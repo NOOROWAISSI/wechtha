@@ -1,7 +1,7 @@
 package model;
 
 import java.time.LocalDate;
-import java.util.List;
+
 
 public class Book implements Media {
     private final String title;
